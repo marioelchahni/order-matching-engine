@@ -43,4 +43,12 @@ public class Order {
     public int getRemainingQuantity() {
         return remainingQuantity;
     }
+
+    public void fill(int qty){
+        if(qty > remainingQuantity || qty<0){
+            throw new IllegalArgumentException("Invalid fill quantity:" + qty);
+        }
+        remainingQuantity-=qty;
+
+    }
 }

@@ -21,4 +21,13 @@ public class OrderBook {
             bids.add(order);
         }
     }
+
+    public Order getBestAsk() {
+        return asks.poll();
+    }
+
+    public Order getBestBid() {
+        return bids.poll();
+    }
 }
+
