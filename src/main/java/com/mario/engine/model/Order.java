@@ -5,9 +5,9 @@ public class Order {
     private final Side side;
     private final int price;
     private int remainingQuantity;
-    private final long l;
+    private final long timestamp;
 
-    public Order(int id, Side side, int price, int quantity, long l) {
+    public Order(int id, Side side, int price, int quantity, long timestamp) {
         if (quantity <= 0) {
             throw new IllegalArgumentException("Quantity must be Positive");
         }
@@ -19,9 +19,25 @@ public class Order {
         this.side = side;
         this.price = price;
         this.remainingQuantity = quantity;
-        this.l = l;
+        this.timestamp = timestamp;
 
 
+    }
+
+    public int getId() {
+        return id;
+    }
+
+    public Side getSide() {
+        return side;
+    }
+
+    public int getPrice() {
+        return price;
+    }
+
+    public long getTimestamp() {
+        return timestamp;
     }
 
     public int getRemainingQuantity() {
