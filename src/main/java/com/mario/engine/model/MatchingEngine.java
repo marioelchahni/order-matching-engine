@@ -34,7 +34,7 @@ public class MatchingEngine {
             bestAsk.fill(qty);
 
             if (bestAsk.getRemainingQuantity() == 0) {
-                book.getBestAsk();
+                book.pollBestAsk();
             }
         }
         return trades;
@@ -55,7 +55,7 @@ public class MatchingEngine {
             bestBid.fill(qty);
 
             if (bestBid.getRemainingQuantity() == 0) {
-                book.getBestBid();
+                book.pollBestBid();
             }
         }
         return trades;

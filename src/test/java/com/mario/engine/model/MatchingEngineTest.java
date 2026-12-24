@@ -70,4 +70,3 @@ import static org.junit.jupiter.api.Assertions.*;
             assertEquals(List.of(new Trade(1, 2, 102, 10)), trades);
         }
     }
-

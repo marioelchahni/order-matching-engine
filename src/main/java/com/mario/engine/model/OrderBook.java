@@ -23,11 +23,20 @@ public class OrderBook {
     }
 
     public Order getBestAsk() {
-        return asks.poll();
+        return asks.peek();
     }
 
     public Order getBestBid() {
+        return bids.peek();
+    }
+
+    public Order pollBestAsk() {
+        return asks.poll();
+    }
+
+    public Order pollBestBid() {
         return bids.poll();
     }
+
 }
 
