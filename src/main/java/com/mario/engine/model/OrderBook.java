@@ -7,8 +7,8 @@ public class OrderBook {
     private final PriorityQueue<Order> asks;
     private final PriorityQueue<Order> bids;
     public OrderBook() {
-        Comparator<Order> askPriority = Comparator.comparing(Order::getPrice).thenComparing(Order::getTimestamp); // your turn
-        Comparator<Order> bidPriority = Comparator.comparing(Order::getPrice).reversed().thenComparing(Order::getTimestamp); // your turn
+        Comparator<Order> askPriority = Comparator.comparing(Order::getPrice).thenComparing(Order::getTimestamp);
+        Comparator<Order> bidPriority = Comparator.comparing(Order::getPrice).reversed().thenComparing(Order::getTimestamp);
         asks = new PriorityQueue<>(askPriority);
         bids = new PriorityQueue<>(bidPriority);
     }
